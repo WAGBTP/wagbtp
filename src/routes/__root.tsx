@@ -108,7 +108,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap",
       },
-      { rel: "icon", type: "image/png", href: "/favicon-wagbtp.png" },
+      { rel: "icon", type: "image/png", href: "/favicon-wag-construction.png" },
     ],
     scripts: [
       {
