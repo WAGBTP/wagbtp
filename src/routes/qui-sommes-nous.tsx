@@ -10,13 +10,13 @@ import { CtaBand, RealisationsExemples, SectionHeading } from "@/components/site
 export const Route = createFileRoute("/qui-sommes-nous")({
   head: () => ({
     meta: [
-      { title: "Qui sommes-nous | WAG BTP, entreprise tous corps d'état" },
+      { title: "Qui sommes-nous | WAG Construction, entreprise tous corps d'état" },
       {
         name: "description",
         content:
-          "WAG BTP, entreprise générale de bâtiment tous corps d'état fondée en 2013, en France métropolitaine et en Guadeloupe. Notre histoire, notre organisation, notre équipe.",
+          "WAG Construction, entreprise générale de bâtiment tous corps d'état fondée en 2013, en France métropolitaine et en Guadeloupe. Notre histoire, notre organisation, notre équipe.",
       },
-      { property: "og:title", content: "Qui sommes-nous — WAG BTP" },
+      { property: "og:title", content: "Qui sommes-nous — WAG Construction" },
       {
         property: "og:description",
         content:
@@ -66,7 +66,7 @@ const equipe = [
     role: "Président",
     photo: willy,
     texte:
-      "Fondateur de WAG-BTP en 2013, il définit la stratégie de l'entreprise et reste l'interlocuteur privilégié des maîtres d'ouvrage.",
+      "Fondateur de WAG Construction en 2013, il définit la stratégie de l'entreprise et reste l'interlocuteur privilégié des maîtres d'ouvrage.",
   },
   {
     nom: "Patrice JOAB",
@@ -118,7 +118,7 @@ function QuiSommesNous() {
       {/* INTRO */}
       <section className="bg-primary">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-10">
-          <p className="eyebrow eyebrow-gold rule-gold">À propos de WAG-BTP</p>
+          <p className="eyebrow eyebrow-gold rule-gold">À propos de WAG Construction</p>
           <h1 className="mt-6 text-[2.5rem] leading-[1.05] text-primary-foreground sm:text-[3.5rem]">
             Qui sommes-nous ?
           </h1>
@@ -139,7 +139,7 @@ function QuiSommesNous() {
           <div className="mt-6 space-y-4 leading-relaxed text-muted-foreground">
             <p>
               Fondée en <strong className="text-foreground">2013</strong> par Willy{" "}
-              <strong className="text-foreground">MERCIRIS</strong>, WAG-BTP est une entreprise
+              <strong className="text-foreground">MERCIRIS</strong>, WAG Construction est une entreprise
               générale de bâtiment tous corps d'état implantée en{" "}
               <strong className="text-foreground">France métropolitaine et en Guadeloupe.</strong>
             </p>

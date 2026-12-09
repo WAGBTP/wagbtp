@@ -9,13 +9,13 @@ import { chiffres, company, img, methode } from "@/lib/site-data";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "WAG BTP réalise vos travaux tous corps d'état, de la visite à la réception" },
+      { title: "WAG Construction réalise vos travaux tous corps d'état, de la visite à la réception" },
       {
         name: "description",
         content:
-          "WAG BTP, entreprise générale de bâtiment tous corps d'état depuis 2013 : rénovation et construction pour particuliers et entreprises en France et Guadeloupe. Devis gratuit.",
+          "WAG Construction, entreprise générale de bâtiment tous corps d'état depuis 2013 : rénovation et construction pour particuliers et entreprises en France et Guadeloupe. Devis gratuit.",
       },
-      { property: "og:title", content: "WAG BTP réalise vos travaux tous corps d'état, de la visite à la réception" },
+      { property: "og:title", content: "WAG Construction réalise vos travaux tous corps d'état, de la visite à la réception" },
       {
         property: "og:description",
         content:
@@ -40,13 +40,13 @@ function Accueil() {
             Tous corps d'état · depuis {company.depuis}
           </p>
           <h1 className="mt-6 text-[2.25rem] leading-[1.05] text-primary-foreground sm:text-[3.25rem] lg:text-[3.5rem]">
-            WAG BTP réalise <span className="text-gold">vos travaux tous corps d'état</span>, de la visite à la réception.
+            WAG Construction réalise <span className="text-gold">vos travaux tous corps d'état</span>, de la visite à la réception.
           </h1>
           <p className="mt-6 font-display text-xl font-bold text-primary-foreground">
             Rénovation, Construction et Extension.
           </p>
           <p className="mt-4 max-w-md text-lg leading-relaxed text-primary-foreground/85">
-            WAG BTP pilote vos travaux tous corps d'état, de l'étude de votre besoin à la réception des travaux, avec
+            WAG Construction pilote vos travaux tous corps d'état, de l'étude de votre besoin à la réception des travaux, avec
             un interlocuteur unique et un suivi de chantier rigoureux.
           </p>
 
@@ -69,7 +69,7 @@ function Accueil() {
 
         <img
           src={img.hero}
-          alt="Villa contemporaine blanche avec terrasse en bois et piscine réalisée par WAG BTP"
+          alt="Villa contemporaine blanche avec terrasse en bois et piscine réalisée par WAG Construction"
           width={1600}
           height={1104}
           className="h-72 w-full bg-muted object-cover sm:h-96 lg:h-full"

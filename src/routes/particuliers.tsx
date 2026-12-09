@@ -16,13 +16,13 @@ import {
 export const Route = createFileRoute("/particuliers")({
   head: () => ({
     meta: [
-      { title: "Rénovation & construction pour particuliers | WAG BTP" },
+      { title: "Rénovation & construction pour particuliers | WAG Construction" },
       {
         name: "description",
         content:
-          "Salle de bain, cuisine, séjour, rénovation complète, construction, extension et terrasse : WAG BTP pilote vos travaux tous corps d'état en France et Guadeloupe.",
+          "Salle de bain, cuisine, séjour, rénovation complète, construction, extension et terrasse : WAG Construction pilote vos travaux tous corps d'état en France et Guadeloupe.",
       },
-      { property: "og:title", content: "Particuliers — Rénovation et construction | WAG BTP" },
+      { property: "og:title", content: "Particuliers — Rénovation et construction | WAG Construction" },
       {
         property: "og:description",
         content:

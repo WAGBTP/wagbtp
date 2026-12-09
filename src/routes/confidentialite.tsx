@@ -5,17 +5,17 @@ import { company } from "@/lib/site-data";
 export const Route = createFileRoute("/confidentialite")({
   head: () => ({
     meta: [
-      { title: "Politique de confidentialité | WAG BTP" },
+      { title: "Politique de confidentialité | WAG Construction" },
       {
         name: "description",
         content:
-          "Politique de confidentialité de WAG BTP : données collectées via le formulaire de devis, finalités, durée de conservation et exercice de vos droits RGPD.",
+          "Politique de confidentialité de WAG Construction : données collectées via le formulaire de devis, finalités, durée de conservation et exercice de vos droits RGPD.",
       },
-      { property: "og:title", content: "Politique de confidentialité | WAG BTP" },
+      { property: "og:title", content: "Politique de confidentialité | WAG Construction" },
       {
         property: "og:description",
         content:
-          "Comment WAG BTP collecte, utilise et conserve les données transmises par les visiteurs du site.",
+          "Comment WAG Construction collecte, utilise et conserve les données transmises par les visiteurs du site.",
       },
       { property: "og:url", content: "/confidentialite" },
     ],
@@ -59,7 +59,7 @@ function Confidentialite() {
         <section>
           <h2 className="text-xl text-foreground">Destinataires et sous-traitants</h2>
           <p className="mt-3">
-            Les demandes sont traitées en interne par l'équipe WAG BTP. Aucune donnée n'est vendue,
+            Les demandes sont traitées en interne par l'équipe WAG Construction. Aucune donnée n'est vendue,
             louée ou transmise à des fins publicitaires. Seuls les prestataires techniques
             strictement nécessaires (messagerie, hébergement) peuvent y accéder.
           </p>

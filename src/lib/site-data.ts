@@ -1,4 +1,4 @@
-import logoAsset from "@/assets/logo-wag-btp.png";
+import logoAsset from "@/assets/logo-wag-construction.png";
 import accueilHeroAsset from "@/assets/accueil-hero-villa.png";
 import airFranceCargoAsset from "@/assets/airfrance-cargo-parking-bornes.jpg";
 import cantineMontmirailApresAsset from "@/assets/facade-cantine-montmirail-renovee.jpg";
@@ -86,7 +86,7 @@ export const appartementHaussmannien = {
     },
     {
       image: daruChantierAsset,
-      alt: "Compagnon WAG BTP reprenant le parquet en point de Hongrie rue Daru",
+      alt: "Compagnon WAG Construction reprenant le parquet en point de Hongrie rue Daru",
       legende: "Reprise du parquet en cours",
     },
   ],
@@ -154,10 +154,10 @@ export const renovationLocalProfessionnel = {
 };
 
 export const company = {
-  name: "WAG BTP",
+  name: "WAG Construction",
   tagline: "Votre vision, notre expertise chantier",
   promesse:
-    "WAG BTP pilote vos travaux tous corps d'état, de l'étude de votre besoin à la réception des travaux, avec un interlocuteur unique et un suivi de chantier rigoureux.",
+    "WAG Construction pilote vos travaux tous corps d'état, de l'étude de votre besoin à la réception des travaux, avec un interlocuteur unique et un suivi de chantier rigoureux.",
   phone: "01 86 04 19 91",
   phoneHref: "tel:+33186041991",
   email: "contact.wagconstruction@gmail.com",

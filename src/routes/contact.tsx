@@ -54,13 +54,13 @@ export const Route = createFileRoute("/contact")({
   },
   head: () => ({
     meta: [
-      { title: "Contact & devis gratuit | WAG BTP" },
+      { title: "Contact & devis gratuit | WAG Construction" },
       {
         name: "description",
         content:
-          "Décrivez votre projet de rénovation ou de construction : WAG BTP vous répond sous 24 à 48h ouvrées. Téléphone, e-mail et formulaire de devis gratuit.",
+          "Décrivez votre projet de rénovation ou de construction : WAG Construction vous répond sous 24 à 48h ouvrées. Téléphone, e-mail et formulaire de devis gratuit.",
       },
-      { property: "og:title", content: "Contact — Devis gratuit | WAG BTP" },
+      { property: "og:title", content: "Contact — Devis gratuit | WAG Construction" },
       {
         property: "og:description",
         content:
