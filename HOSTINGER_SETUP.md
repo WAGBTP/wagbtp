@@ -86,7 +86,33 @@ MAIL_FROM_EMAIL=contact@wagconstruction.fr
 4. Enregistrer : Hostinger redéploie l'application et conserve ces valeurs pour
    les livraisons suivantes.
 
-## 4. Vérifier le déploiement du code
+## 4. Paramètres de compilation dans hPanel
+
+Dans **Déploiement depuis GitHub → paramètres de compilation** :
+
+| Paramètre | Valeur |
+|---|---|
+| Durée d'exécution (runtime) | Node.js (pas Bun / « Chignon ») |
+| Version Node.js | 22.x |
+| Package manager | npm |
+| Commande de build | `npm run build` |
+| Dossier de sortie | `.output` |
+| Fichier d'entrée | `server/index.mjs` |
+
+> **Important** : le fichier d'entrée est relatif au dossier de sortie `.output`.
+> - `src/server.ts` est un fichier source : il n'existe pas dans `.output`.
+> - `.output/server/index.mjs` est cherché dans `.output/.output/...`.
+>
+> Dans les deux cas, le déploiement échoue avec « Entry file not found ».
+
+Pour tester en local : `npm ci && npm run build && npm start` (port 3000, ou
+`PORT=3999 npm start`).
+
+Si le site a été déplacé sur un autre domaine (par exemple `wag-construction.com`),
+placer le fichier `.env` persistant dans `~/domains/<domaine>/.env` ou utiliser les
+variables d'environnement de hPanel.
+
+## 5. Vérifier le déploiement du code
 
 Assurez-vous que la dernière version du dépôt GitHub est bien déployée sur Hostinger :
 
@@ -107,7 +133,7 @@ Redémarrer ensuite l'application déployée :
 touch ~/domains/wagbtp.fr/hbuilds/current/nodejs/tmp/restart.txt
 ```
 
-## 5. Tester le formulaire
+## 6. Tester le formulaire
 
 1. Ouvrir le site en production
 2. Aller sur la page **Contact**

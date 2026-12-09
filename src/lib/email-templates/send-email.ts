@@ -71,9 +71,12 @@ async function loadMailConfig(): Promise<MailConfig> {
     const home = process.env['HOME']
     const user = process.env['USER'] || process.env['LOGNAME']
     const cwd = process.cwd()
+    // Le site a été déployé sous wagbtp.fr puis sous wag-construction.com :
+    // on cherche le fichier persistant dans les deux dossiers de domaine.
+    const domainDirs = ['domains/wag-construction.com', 'domains/wagbtp.fr']
     const candidates = [
-      ...(home ? [path.join(home, 'domains/wagbtp.fr/.env')] : []),
-      ...(user ? [path.join('/home', user, 'domains/wagbtp.fr/.env')] : []),
+      ...(home ? domainDirs.map((dir) => path.join(home, dir, '.env')) : []),
+      ...(user ? domainDirs.map((dir) => path.join('/home', user, dir, '.env')) : []),
       path.resolve(cwd, '../../../../.env'),
       path.resolve(cwd, '../../../.env'),
       path.resolve(cwd, '../../.env'),
@@ -96,7 +99,7 @@ async function loadMailConfig(): Promise<MailConfig> {
 
   if (!apiKey) {
     throw new Error(
-      "RESEND_API_KEY n'est pas configurée dans Hostinger ni dans ~/domains/wagbtp.fr/.env",
+      "RESEND_API_KEY n'est pas configurée dans Hostinger ni dans ~/domains/<domaine>/.env",
     )
   }
 
