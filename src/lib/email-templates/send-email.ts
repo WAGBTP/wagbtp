@@ -7,7 +7,7 @@ import { TEMPLATES } from './registry'
 // Server-only : lit RESEND_API_KEY. Ne jamais importer depuis un composant client.
 // Envoi 100% autonome via l'API HTTP de Resend (aucune dépendance externe).
 
-const DEFAULT_SITE_NAME = 'WAG BTP'
+const DEFAULT_SITE_NAME = 'WAG Construction'
 const DEFAULT_FROM_EMAIL = 'contact@wagconstruction.fr'
 
 type MailConfig = {

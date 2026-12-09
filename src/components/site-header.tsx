@@ -32,7 +32,7 @@ export function SiteHeader() {
       <div className="mx-auto grid h-20 max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 sm:px-6 lg:grid-cols-[auto_1fr_auto] lg:px-10">
         <Link to="/" className="flex min-w-0 items-center" onClick={() => setOpen(false)}>
           <LogoWagBtp />
-          <span className="sr-only">WAG BTP — accueil</span>
+          <span className="sr-only">WAG Construction — accueil</span>
         </Link>
 
         <nav className="hidden items-center justify-center gap-5 lg:flex xl:gap-8" aria-label="Navigation principale">
@@ -64,7 +64,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-2 lg:hidden">
           <a
             href={company.phoneHref}
-            aria-label={`Appeler WAG BTP au ${company.phone}`}
+            aria-label={`Appeler WAG Construction au ${company.phone}`}
             className="inline-flex size-11 items-center justify-center rounded-md bg-primary text-primary-foreground"
           >
             <Phone className="size-5" aria-hidden="true" />

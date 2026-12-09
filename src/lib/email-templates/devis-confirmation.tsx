@@ -28,7 +28,7 @@ function DevisConfirmation({
   return (
     <Html lang="fr">
       <Head />
-      <Preview>Nous avons bien reçu votre demande de devis — WAG BTP</Preview>
+      <Preview>Nous avons bien reçu votre demande de devis — WAG Construction</Preview>
       <Body style={{ backgroundColor: "#FAFAF8", fontFamily: "Helvetica, Arial, sans-serif" }}>
         <Container style={{ maxWidth: "560px", margin: "0 auto", padding: "32px 24px" }}>
           <Text
@@ -41,7 +41,7 @@ function DevisConfirmation({
               fontWeight: 700,
             }}
           >
-            WAG BTP
+            WAG Construction
           </Text>
           <Heading
             style={{ margin: "16px 0 0", fontSize: "26px", lineHeight: 1.15, color: "#1C1C22" }}
@@ -88,7 +88,7 @@ function DevisConfirmation({
             Une précision à ajouter ? Répondez simplement à cet e-mail.
           </Text>
           <Text style={{ fontSize: "13px", lineHeight: 1.6, color: "#6B6B73" }}>
-            WAG BTP — Rénovation & construction · France · Guadeloupe
+            WAG Construction — Rénovation & construction · France · Guadeloupe
           </Text>
         </Container>
       </Body>
@@ -98,7 +98,7 @@ function DevisConfirmation({
 
 export const template = {
   component: DevisConfirmation,
-  subject: "Nous avons bien reçu votre demande de devis — WAG BTP",
+  subject: "Nous avons bien reçu votre demande de devis — WAG Construction",
   displayName: "Accusé de réception — demande de devis",
   previewData: {
     prenom: "Camille",

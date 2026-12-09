@@ -14,13 +14,13 @@ import {
 export const Route = createFileRoute("/entreprises")({
   head: () => ({
     meta: [
-      { title: "Parcs immobiliers, locaux professionnels et marchés publics | WAG BTP" },
+      { title: "Parcs immobiliers, locaux professionnels et marchés publics | WAG Construction" },
       {
         name: "description",
         content:
-          "WAG BTP rénove parcs immobiliers, locaux professionnels, commerces et bâtiments publics en France et Guadeloupe : site occupé, pilotage multi-sites, reporting et interlocuteur unique.",
+          "WAG Construction rénove parcs immobiliers, locaux professionnels, commerces et bâtiments publics en France et Guadeloupe : site occupé, pilotage multi-sites, reporting et interlocuteur unique.",
       },
-      { property: "og:title", content: "Entreprises — Rénovation tous corps d'état | WAG BTP" },
+      { property: "og:title", content: "Entreprises — Rénovation tous corps d'état | WAG Construction" },
       {
         property: "og:description",
         content:
@@ -91,7 +91,7 @@ function Entreprises() {
         </div>
         <img
           src={img.entreprisesHero}
-          alt="Façade sur cour et accès d'un local professionnel rénové par WAG BTP"
+          alt="Façade sur cour et accès d'un local professionnel rénové par WAG Construction"
           width={1200}
           height={900}
           className="h-72 w-full bg-muted object-cover sm:h-96 lg:h-full"
@@ -267,7 +267,7 @@ function Entreprises() {
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-10">
         <SectionHeading
           eyebrow="Nos engagements"
-          titre="Ce que vous obtenez en confiant votre projet à WAG BTP."
+          titre="Ce que vous obtenez en confiant votre projet à WAG Construction."
         />
         <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {engagementsPro.map((e) => (

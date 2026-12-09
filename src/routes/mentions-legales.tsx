@@ -5,16 +5,16 @@ import { company } from "@/lib/site-data";
 export const Route = createFileRoute("/mentions-legales")({
   head: () => ({
     meta: [
-      { title: "Mentions légales | WAG BTP" },
+      { title: "Mentions légales | WAG Construction" },
       {
         name: "description",
         content:
-          "Mentions légales du site WAG BTP : éditeur, hébergement, propriété intellectuelle et traitement des données personnelles.",
+          "Mentions légales du site WAG Construction : éditeur, hébergement, propriété intellectuelle et traitement des données personnelles.",
       },
-      { property: "og:title", content: "Mentions légales | WAG BTP" },
+      { property: "og:title", content: "Mentions légales | WAG Construction" },
       {
         property: "og:description",
-        content: "Informations légales relatives au site vitrine de WAG BTP.",
+        content: "Informations légales relatives au site vitrine de WAG Construction.",
       },
       { property: "og:url", content: "/mentions-legales" },
     ],
@@ -44,7 +44,7 @@ function MentionsLegales() {
           <h2 className="text-xl text-foreground">Identité de l'entreprise</h2>
           <dl className="mt-3 grid gap-x-6 gap-y-2 sm:grid-cols-[auto_1fr]">
             {[
-              ["Raison sociale", "WAG BTP"],
+              ["Raison sociale", "WAG Construction"],
               ["Forme juridique", "[À COMPLÉTER]"],
               ["SIRET", "[À COMPLÉTER]"],
               ["Directeur de publication", "[À COMPLÉTER]"],
