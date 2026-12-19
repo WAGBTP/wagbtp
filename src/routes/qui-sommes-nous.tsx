@@ -148,7 +148,7 @@ function QuiSommesNous() {
         </div>
         <dl className="grid grid-cols-2 gap-px self-start border border-border bg-border">
           {chiffres.map((c) => (
-            <div key={c.valeur} className="bg-card p-6">
+            <div key={c.valeur} className="bg-card p-6 last:col-span-2">
               <dt className="font-display text-2xl font-extrabold leading-tight text-primary">{c.valeur}</dt>
               <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">{c.libelle}</dd>
             </div>
@@ -193,7 +193,7 @@ function QuiSommesNous() {
           titre="Des femmes et des hommes au service de vos projets"
           texte="Une équipe de direction resserrée et disponible, qui suit chaque chantier de l'étude à la livraison."
         />
-        <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {equipe.map((m) => (
             <li key={m.nom} className="border border-border bg-card p-6 text-center">
               <img

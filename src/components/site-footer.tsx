@@ -13,8 +13,8 @@ export function SiteFooter() {
             <LogoWagBtp onDark />
           </div>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-anthracite-foreground/60">
-            Entreprise générale de bâtiment tous corps d'état, forte de {company.experience}
-            d'expérience, en France et en Guadeloupe.
+            Entreprise générale de bâtiment tous corps d'état, forte de{" "}
+            {company.experience} d'expérience, en France et en Guadeloupe.
           </p>
         </div>
 
