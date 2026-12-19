@@ -161,7 +161,14 @@ function Contact() {
 
   const infos = [
     { icon: MapPin, titre: "Zone d'intervention", valeur: "France · Guadeloupe" },
-    { icon: Phone, titre: "Téléphone", valeur: company.phone, href: company.phoneHref },
+    {
+      icon: Phone,
+      titre: "Téléphone",
+      valeur: company.phone,
+      href: company.phoneHref,
+      valeur2: `${company.phoneGuadeloupe} (Guadeloupe)`,
+      href2: company.phoneGuadeloupeHref,
+    },
     { icon: Mail, titre: "E-mail", valeur: company.email, href: `mailto:${company.email}` },
     { icon: Clock, titre: "Délai de réponse", valeur: "Sous 24 à 48h ouvrées" },
   ];
@@ -200,6 +207,14 @@ function Contact() {
                   ) : (
                     <span className="block text-sm text-muted-foreground">{info.valeur}</span>
                   )}
+                  {"href2" in info && info.href2 ? (
+                    <a
+                      href={info.href2}
+                      className="block break-words text-sm text-primary hover:underline"
+                    >
+                      {info.valeur2}
+                    </a>
+                  ) : null}
                 </span>
               </li>
             ))}

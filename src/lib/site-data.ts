@@ -160,11 +160,13 @@ export const company = {
     "WAG Construction pilote vos travaux tous corps d'état, de l'étude de votre besoin à la réception des travaux, avec un interlocuteur unique et un suivi de chantier rigoureux.",
   phone: "01 86 04 19 91",
   phoneHref: "tel:+33186041991",
+  phoneGuadeloupe: "+590 690 56 29 71",
+  phoneGuadeloupeHref: "tel:+590690562971",
   email: "contact.wagconstruction@gmail.com",
   address: "59 rue de Ponthieu, 75008 Paris",
   zones: "France et Guadeloupe",
   delaiReponse: "Réponse sous 24 à 48h ouvrées",
-  depuis: "2013",
+  experience: "plus de 25 ans",
 };
 
 export const valeurs = [
@@ -187,8 +189,7 @@ export const valeurs = [
 ];
 
 export const chiffres = [
-  { valeur: "2013", libelle: "Année de création de l'entreprise" },
-  { valeur: "+ de 25 ans", libelle: "D'expérience BTP cumulés dans l'équipe" },
+  { valeur: "25+ ans", libelle: "D'expérience de nos équipes" },
   { valeur: "2", libelle: "Territoires : France et Guadeloupe" },
   { valeur: "Tous", libelle: "Corps d'état pilotés en interne" },
 ];

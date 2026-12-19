@@ -118,10 +118,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "GeneralContractor",
           name: "WAG Construction",
           description:
-            "Entreprise générale de bâtiment tous corps d'état depuis 2013 : rénovation et construction pour particuliers et entreprises en France et en Guadeloupe.",
-          telephone: "+33186041991",
+            "Entreprise générale de bâtiment tous corps d'état, plus de 25 ans d'expérience : rénovation et construction pour particuliers et entreprises en France et en Guadeloupe.",
+          telephone: ["+33186041991", "+590690562971"],
           email: "contact.wagconstruction@gmail.com",
-          foundingDate: "2013",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Paris",

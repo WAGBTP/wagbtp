@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "WAG Construction, entreprise générale de bâtiment tous corps d'état depuis 2013 : rénovation et construction pour particuliers et entreprises en France et Guadeloupe. Devis gratuit.",
+          "WAG Construction, entreprise générale de bâtiment tous corps d'état, plus de 25 ans d'expérience : rénovation et construction pour particuliers et entreprises en France et Guadeloupe. Devis gratuit.",
       },
       { property: "og:title", content: "WAG Construction réalise vos travaux tous corps d'état, de la visite à la réception" },
       {
@@ -37,7 +37,7 @@ function Accueil() {
       <section className="grid lg:grid-cols-2">
         <div className="blueprint relative flex flex-col justify-center bg-primary px-4 py-14 sm:px-6 sm:py-20 lg:min-h-[38rem] lg:py-24 lg:pl-10 lg:pr-14 xl:pl-16">
           <p className="eyebrow eyebrow-gold rule-gold">
-            Tous corps d'état · depuis {company.depuis}
+            Tous corps d'état · {company.experience} d'expérience
           </p>
           <h1 className="mt-6 text-[2.25rem] leading-[1.05] text-primary-foreground sm:text-[3.25rem] lg:text-[3.5rem]">
             WAG Construction réalise <span className="text-gold">vos travaux tous corps d'état</span>, de la visite à la réception.
