@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Award, Handshake, Leaf } from "lucide-react";
 
-import willy from "@/assets/equipe-willy-merciris.svg";
 import patrice from "@/assets/equipe-patrice-joab.svg";
 import danzel from "@/assets/equipe-danzel-merciris.svg";
 import helene from "@/assets/equipe-helene-bouchaut.svg";
@@ -14,13 +13,13 @@ export const Route = createFileRoute("/qui-sommes-nous")({
       {
         name: "description",
         content:
-          "WAG Construction, entreprise générale de bâtiment tous corps d'état fondée en 2013, en France métropolitaine et en Guadeloupe. Notre histoire, notre organisation, notre équipe.",
+          "WAG Construction, entreprise générale de bâtiment tous corps d'état forte de plus de 25 ans d'expérience, en France métropolitaine et en Guadeloupe. Notre histoire, notre organisation, notre équipe.",
       },
       { property: "og:title", content: "Qui sommes-nous — WAG Construction" },
       {
         property: "og:description",
         content:
-          "Une entreprise générale de bâtiment tous corps d'état, structurée et engagée, qui accompagne les maîtres d'ouvrage publics et privés depuis 2013.",
+          "Une entreprise générale de bâtiment tous corps d'état, structurée et engagée, qui accompagne les maîtres d'ouvrage publics et privés, forte de plus de 25 ans d'expérience.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -32,7 +31,6 @@ export const Route = createFileRoute("/qui-sommes-nous")({
 });
 
 const chiffres = [
-  { valeur: "2013", libelle: "Année de création" },
   { valeur: "25+ ans", libelle: "d'expertise BTP" },
   { valeur: "France & Guadeloupe", libelle: "Une présence en métropole et aux Antilles" },
   { valeur: "TCE", libelle: "Tous corps d'état, du gros œuvre à la livraison" },
@@ -62,11 +60,11 @@ const phases = [
 
 const equipe = [
   {
-    nom: "Willy MERCIRIS",
+    nom: "Danzel MERCIRIS",
     role: "Président",
-    photo: willy,
+    photo: danzel,
     texte:
-      "Fondateur de WAG Construction en 2013, il définit la stratégie de l'entreprise et reste l'interlocuteur privilégié des maîtres d'ouvrage.",
+      "Fondateur de WAG Construction, il définit la stratégie de l'entreprise et reste l'interlocuteur privilégié des maîtres d'ouvrage.",
   },
   {
     nom: "Patrice JOAB",
@@ -74,13 +72,6 @@ const equipe = [
     photo: patrice,
     texte:
       "Ingénieur travaux fort de plus de 25 ans d'expérience, il pilote les études techniques et garantit la qualité d'exécution des ouvrages.",
-  },
-  {
-    nom: "Danzel MERCIRIS",
-    role: "Conducteur de travaux",
-    photo: danzel,
-    texte:
-      "Sur le terrain au quotidien, il organise les chantiers, coordonne les équipes et veille au respect des délais et de la sécurité.",
   },
   {
     nom: "Hélène BOUCHAUT",
@@ -124,7 +115,7 @@ function QuiSommesNous() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-primary-foreground/85">
             Une entreprise générale de bâtiment tous corps d'état, structurée et engagée, qui
-            accompagne les maîtres d'ouvrage publics et privés depuis 2013.
+            accompagne les maîtres d'ouvrage publics et privés, forte de plus de 25 ans d'expérience.
           </p>
           <p className="mt-8 border-l-2 border-gold pl-4 font-display text-xl font-bold text-gold">
             « Votre vision, notre expertise chantier. »
@@ -138,13 +129,13 @@ function QuiSommesNous() {
           <SectionHeading eyebrow="Notre histoire" titre="Construire durablement. Rénover avec maîtrise." />
           <div className="mt-6 space-y-4 leading-relaxed text-muted-foreground">
             <p>
-              Fondée en <strong className="text-foreground">2013</strong> par Willy{" "}
+              Fondée par Danzel{" "}
               <strong className="text-foreground">MERCIRIS</strong>, WAG Construction est une entreprise
               générale de bâtiment tous corps d'état implantée en{" "}
               <strong className="text-foreground">France métropolitaine et en Guadeloupe.</strong>
             </p>
             <p>
-              Depuis plus de 10 ans, nous accompagnons les maîtres d'ouvrage publics et privés dans
+              Nous accompagnons les maîtres d'ouvrage publics et privés dans
               la réalisation de leurs projets : logements, bâtiments publics, équipements
               techniques, projets tertiaires et réhabilitations lourdes.
             </p>
