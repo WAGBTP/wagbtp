@@ -13,8 +13,8 @@ export function SiteFooter() {
             <LogoWagBtp onDark />
           </div>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-anthracite-foreground/60">
-            Entreprise générale de bâtiment tous corps d'état depuis {company.depuis}, en
-            France et en Guadeloupe.
+            Entreprise générale de bâtiment tous corps d'état, forte de{" "}
+            {company.experience} d'expérience, en France et en Guadeloupe.
           </p>
         </div>
 
@@ -26,6 +26,12 @@ export function SiteFooter() {
               <a href={company.phoneHref} className="inline-flex items-center gap-2 hover:text-gold">
                 <Phone className="size-4 shrink-0 text-gold" aria-hidden="true" />
                 {company.phone}
+              </a>
+            </li>
+            <li>
+              <a href={company.phoneGuadeloupeHref} className="inline-flex items-center gap-2 hover:text-gold">
+                <Phone className="size-4 shrink-0 text-gold" aria-hidden="true" />
+                {company.phoneGuadeloupe} (Guadeloupe)
               </a>
             </li>
             <li>
