@@ -25,6 +25,9 @@ import localProCouloirAsset from "@/assets/local-pro-couloir.jpg";
 import localProReserveAsset from "@/assets/local-pro-reserve.jpg";
 import localProFacadeCourAsset from "@/assets/local-pro-facade-cour.jpg";
 import localProPlateauCarreleAsset from "@/assets/local-pro-plateau-carrele.jpg";
+import maisonsJardinAsset from "@/assets/maisons-individuelles-jardin.webp";
+import maisonTerrasseAsset from "@/assets/maison-individuelle-terrasse.webp";
+import maisonsPiscineAsset from "@/assets/maisons-individuelles-piscine.webp";
 import sdbAvantAsset from "@/assets/sdb-particulier-avant.png";
 import sdbApresAsset from "@/assets/sdb-particulier-apres.png";
 import cuisineAvantAsset from "@/assets/cuisine-particulier-avant.png";
@@ -88,6 +91,27 @@ export const appartementHaussmannien = {
       image: daruChantierAsset,
       alt: "Compagnon WAG Construction reprenant le parquet en point de Hongrie rue Daru",
       legende: "Reprise du parquet en cours",
+    },
+  ],
+};
+
+export const maisonsIndividuelles = {
+  titre: "Maisons individuelles",
+  galerie: [
+    {
+      image: maisonTerrasseAsset,
+      alt: "Maison individuelle blanche à toiture bleue, terrasse couverte en bois et volets en bois",
+      legende: "Terrasse couverte et volets bois",
+    },
+    {
+      image: maisonsPiscineAsset,
+      alt: "Maisons individuelles autour d'une piscine entourée de pierre naturelle",
+      legende: "Piscine et abords en pierre",
+    },
+    {
+      image: maisonsJardinAsset,
+      alt: "Deux maisons individuelles à toiture bleue, allées en pierre et jardin planté",
+      legende: "Allées et jardin paysager",
     },
   ],
 };
