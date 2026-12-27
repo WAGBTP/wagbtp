@@ -7,6 +7,7 @@ import { BeforeAfter, CtaBand, PhotoPlaceholder, SectionHeading } from "@/compon
 import {
   appartementHaussmannien,
   constructionSoignolles,
+  maisonsIndividuelles,
   methode,
   pavillonThiais,
   projetsConstruction,
@@ -140,6 +141,28 @@ function Particuliers() {
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
             {projetsConstruction.map((p) => (
               <ProjetCard key={p.slug} projet={p} />
+            ))}
+          </div>
+
+          <h3 className="mt-16 text-2xl">{maisonsIndividuelles.titre}</h3>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {maisonsIndividuelles.galerie.map((photo, index) => (
+              <figure
+                key={photo.image}
+                className={`relative overflow-hidden bg-muted ${index === 0 ? "sm:col-span-2 lg:col-span-1" : ""}`}
+              >
+                <img
+                  src={photo.image}
+                  alt={photo.alt}
+                  width={1024}
+                  height={768}
+                  loading="lazy"
+                  className="aspect-4/3 h-full w-full object-cover"
+                />
+                <figcaption className="absolute inset-x-0 bottom-0 bg-anthracite/85 px-4 py-3 font-display text-xs font-bold uppercase tracking-[0.18em] text-anthracite-foreground">
+                  {photo.legende}
+                </figcaption>
+              </figure>
             ))}
           </div>
         </div>
